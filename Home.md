@@ -151,7 +151,7 @@ cryptoNet.closeAll()
 CryptoNet hashes passwords before sending them across the network, and before storing them.
 This makes CryptoNet's login system much more secure than your average password door!
 
-For an example of a secure password door made with CryptoNet, see the [door example](doorExample.md).
+For an example of a secure password door made with CryptoNet, see the [door example](https://github.com/SiliconSloth/CryptoNet/blob/master/doorExample.md).
 
 **Note: While CryptoNet aims to be much more secure than standard Rednet,
 I am not a security expert and cannot guarantee its effectiveness. 
